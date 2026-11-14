@@ -26,7 +26,7 @@ in
     };
 
     home.file =
-      if pkgs.stdenv.isDarwin then
+      if pkgs.stdenv.hostPlatform.isDarwin then
         {
           ".config/alacritty/main.toml".source = dotfiles + "/config/alacritty/main.toml";
           ".config/alacritty/alacritty-dark.toml".source = dotfiles + "/config/alacritty/alacritty-dark.toml";
@@ -113,7 +113,7 @@ in
         esac
       '')
     ]
-    ++ (if pkgs.stdenv.isDarwin then [ ] else [ pkgs.ueberzugpp ]);
+    ++ (if pkgs.stdenv.hostPlatform.isDarwin then [ ] else [ pkgs.ueberzugpp ]);
   };
 
 }

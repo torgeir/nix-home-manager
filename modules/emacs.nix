@@ -8,7 +8,7 @@
 let
   cfg = config.programs.t-emacs;
   emacs =
-    if pkgs.stdenv.isDarwin then
+    if pkgs.stdenv.hostPlatform.isDarwin then
       (pkgs.emacs30.overrideAttrs (old: {
         # inspiration https://github.com/noctuid/dotfiles/blob/30f615d0a8aed54cb21c9a55fa9c50e5a6298e80/nix/overlays/emacs.nix
         patches = (old.patches or [ ]) ++ [
@@ -25,7 +25,7 @@ let
       })).override
         {
           # TODO still not working on macos
-          withNativeCompilation = pkgs.stdenv.isLinux;
+          withNativeCompilation = pkgs.stdenv.hostPlatform.isLinux;
         }
     else
       pkgs.emacs-pgtk;
@@ -66,7 +66,7 @@ in
         graphviz
 
         # emacs deps
-        (if pkgs.stdenv.isDarwin then nodejs_22 else nodejs_26)
+        (if pkgs.stdenv.hostPlatform.isDarwin then nodejs_22 else nodejs_26)
         #prettier
         bash-language-server
         yaml-language-server
