@@ -22,7 +22,7 @@ in
     # https://freerangebits.com/posts/2023/12/gnupg-broke-emacs/
     programs.gpg = {
       enable = true;
-      package = pkgs.gnupg24;
+      package = pkgs.gnupg; # 2.4.x, gnupg24 attr was dropped from nixpkgs
     };
 
     services.gpg-agent =
