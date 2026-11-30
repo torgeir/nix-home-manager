@@ -61,6 +61,7 @@ in {
       #:schema https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json
       version = 2
       final_space = true
+      shell_integration = true # osc 133 prompt marks, tmux jumps between prompts with them
       console_title_template = '{{ .Shell }} in {{ .Folder }}'
       tooltips_action = "extend" # replace
       notice = false
