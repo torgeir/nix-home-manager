@@ -89,7 +89,7 @@ in {
           #  '{{ if and (gt .Ahead 0) (gt .Behind 0) }}#ff4500{{ end }}',
           #  '{{ if gt .Ahead 0 }}#B388FF{{ end }}',
           #  '{{ if gt .Behind 0 }}#B388FF{{ end }}']
-          template = ' {{ .UpstreamIcon }}{{ .HEAD }}<p:grey>{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }}  {{ .StashCount }}{{ end }} '
+          template = ' {{ .UpstreamIcon }}{{ .HEAD }}<p:grey>{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }}  {{ .StashCount }}{{ end }}</> '
           background = 'transparent'
           foreground = 'green'
 
