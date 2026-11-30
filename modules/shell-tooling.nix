@@ -142,14 +142,6 @@ in {
           background = 'transparent'
           template = '❯'
 
-      [transient_prompt]
-        foreground_templates = [
-          "{{if gt .Code 0}}red{{end}}",
-          "{{if eq .Code 0}}green{{end}}",
-        ]
-        background = 'transparent'
-        template = '❯ '
-
       [secondary_prompt]
         foreground = 'green'
         background = 'transparent'
