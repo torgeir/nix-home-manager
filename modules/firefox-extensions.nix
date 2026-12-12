@@ -31,43 +31,43 @@ in {
 
   darkreader = buildExtension rec {
     pname = "darkreader";
-    version = "4.9.110";
+    version = "4.9.137";
     id = "addon@darkreader.org";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4638146/darkreader-4.9.118.xpi";
-    sha256 = "154k9hn7ak8x0kvvxvdj4p7q0lkn03rp4n4sxnfy2pjlhh7dmlk9";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi";
+    sha256 = "0ggyjz1h2blab5d6g5x58lkjlbb5cddzfsysskqwks7xdx8dl1ip";
   };
 
   ublock-origin = buildExtension rec {
     pname = "ublock-origin";
-    version = "1.65.0";
+    version = "1.77.4";
     id = "uBlock0@raymondhill.net";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4629131/ublock_origin-1.68.0.xpi";
-    sha256 = "05a3f11dcbdj6s6c70x7hanqrpdv35lia4ia490qh0clljylmbsw";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi";
+    sha256 = "0jmpqkgnj7sd1ybn1qwramn8dy57yx905s93jiijm86mcfw55zaz";
   };
 
   # ! name has -, filename has _
   onepassword-x-password-manager = buildExtension rec {
     pname = "1password-x-password-manager";
-    version = "8.11.8.40.";
+    version = "8.12.48.25";
     id = "{d634138d-c276-4fc8-924b-40a0ea21d284}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4644396/1password_x_password_manager-8.11.23.2.xpi";
-    sha256 = "1kc6278qdyj2zcrsip38rpy8cf9dmd54jrfhz5fbs4rhyhp7hjiv";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5337231/1password_x_password_manager-8.12.48.25.xpi";
+    sha256 = "0z93wa557ag2va5iyk6clraf0midlwgvd0inl45l0xbbysm8sj0z";
   };
 
   vimium-ff = buildExtension rec {
     pname = "vimium-ff";
-    version = "2.3";
+    version = "2.4.2";
     id = "{d7742d87-e61d-4b78-b8a1-b469842139fa}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4618554/vimium_ff-2.3.1.xpi";
-    sha256 = "0wqlb4iik74h1jilkif20zl6br3l3rfvjq2fdsic4f8rnhf8c6rc";
+    url = "https://addons.mozilla.org/firefox/downloads/file/4717567/vimium_ff-2.4.2.xpi";
+    sha256 = "15nixab67dxah8kzqhdl8yn9yh31kqaq35xib89fjyhfb1kjl7hk";
   };
 
   multi-account-containers = buildExtension rec {
     pname = "multi-account-containers";
-    version = "8.3.0";
+    version = "8.4.1";
     id = "@testpilot-containers";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4627302/multi_account_containers-8.3.6.xpi";
-    sha256 = "0jnk4k8nr33sr9z8gkn4izxvlajak5zr47cz8ikg3v2bhidy6gdz";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5272233/multi_account_containers-8.4.1.xpi";
+    sha256 = "0r4vqxjgk64lilbfl4pm8yg9nj54zkhdwq5l72bc1hjq053rsp89";
   };
 
   firefox-color = buildExtension rec {
@@ -80,18 +80,18 @@ in {
 
   tree-style-tab = buildExtension rec {
     pname = "tree-style-tab";
-    version = "4.2.5";
+    version = "4.5.1";
     id = "treestyletab@piro.sakura.ne.jp";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4602712/tree_style_tab-4.2.7.xpi";
-    sha256 = "06q26yd2smv5rb9x7g4r3z206g8vj795pqlcjqjsp22pcf0a73q9";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5379329/tree_style_tab-4.5.1.xpi";
+    sha256 = "06wii8vnf5dbs4yiknsk6hr7w5nm2rx4pbg6l3zhxq39vsbjnmxk";
   };
 
   sidebery = buildExtension rec {
     pname = "sidebery";
-    version = "5.3.3";
+    version = "5.7.0";
     id = "{3c078156-979c-498b-8990-85f7987dd929}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4613339/sidebery-5.4.0.xpi";
-    sha256 = "16gm10jhk2wnxpxw167jwqs6s3qjxa5kpipmmy6h2nscvxbk2jhq";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5326602/sidebery-5.7.0.xpi";
+    sha256 = "19agyh83zhbi8aivnv6lalb4za5fz22f12hl9dcdwzzbh16j6vx0";
   };
 
 }
