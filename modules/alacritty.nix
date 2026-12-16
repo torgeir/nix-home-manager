@@ -93,8 +93,13 @@ in
       (pkgs.writeShellScriptBin "alacritty-open-folder" ''
         case $(uname) in
           Linux)
-            thunar "$1"
-            swaymsg "[app_id=thunar]" focus
+            # thunar blocks until the window closes, so start it in the
+            # background and focus the window once it shows up
+            thunar "$1" &
+            for i in 1 2 3 4 5 6 7 8 9 10; do
+              swaymsg -q "[app_id=thunar]" focus && break
+              sleep 0.2
+            done
             ;;
           Darwin)
             open -a Finder -- "$1"
